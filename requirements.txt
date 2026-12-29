@@ -1,0 +1,5 @@
+streamlit>=1.38
+pandas>=2.0
+pypdf>=4.0
+python-docx>=1.1
+microsoft-copilot-sdk>=2.0.16,<3
